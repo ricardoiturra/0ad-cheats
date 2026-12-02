@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<object name="gaiaEditor" type="image" sprite="ModernDialog" size="100%-322 98 100%-18 552" hidden="true" z="30">
+	<object type="text" style="TitleText" size="12 5 100%-12 32" ghost="true">
+		<translatableAttribute id="caption">Gaia — Creative Mode</translatableAttribute>
+	</object>
+	<object name="gaiaSearch" type="input" style="ModernInput" size="15 37 100%-15 62" max_length="100">
+		<translatableAttribute id="placeholder_text">Search objects</translatableAttribute>
+	</object>
+	<object name="gaiaCategory" type="dropdown" style="ModernDropDown" size="15 68 100%-15 93" dropdown_size="220"/>
+	<object name="gaiaVariant" type="dropdown" style="ModernDropDown" size="15 99 100%-15 124" dropdown_size="340"/>
+	<object name="gaiaPreviewImage" type="image" sprite="snIconPortrait" size="15 131 100%-15 296" ghost="true"/>
+	<object name="gaiaPreviewMessage" type="text" style="ModernLabelText" size="15 198 100%-15 228" text_align="center" ghost="true">
+		<translatableAttribute id="caption">Select an object to preview</translatableAttribute>
+	</object>
+	<object name="gaiaResourceIcon" type="text" style="ModernLabelText" size="15 307 50% 331" ghost="true"/>
+	<object name="gaiaModel" type="button" style="StoneButton" size="100%-132 300 100%-15 325"/>
+	<object name="gaiaInstructions" type="text" style="ModernLabelText" size="15 328 100%-15 366" ghost="true">
+		<translatableAttribute id="caption">Click for one copy. Hold for 3 seconds for 100.</translatableAttribute>
+	</object>
+	<object name="gaiaBrushSpacingLabel" type="text" style="ModernLabelText" size="15 367 100%-15 385" ghost="true"/>
+	<object name="gaiaBrushSpacing" type="slider" style="ModernSlider" size="15 385 100%-15 398"/>
+	<object name="gaiaBurstMode" type="checkbox" style="ModernTickBox" size="15 401 37 420"/>
+	<object type="text" style="ModernLabelText" size="43 399 100%-15 422" ghost="true">
+		<translatableAttribute id="caption">Burst mode</translatableAttribute>
+	</object>
+	<object name="gaiaMode" type="button" style="StoneButton" size="15 425 89 450">
+		<translatableAttribute id="caption">Remove</translatableAttribute>
+	</object>
+	<object name="gaiaUndo" type="button" style="StoneButton" size="96 425 161 450">
+		<translatableAttribute id="caption">Undo</translatableAttribute>
+	</object>
+	<object name="gaiaFinish" type="button" style="StoneButton" size="168 425 100%-15 450">
+		<translatableAttribute id="caption">Apply and return</translatableAttribute>
+	</object>
+</object>

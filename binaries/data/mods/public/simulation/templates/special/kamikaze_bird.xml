@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/plane">
+  <Attack replace="">
+    <Melee>
+      <AttackName>Dive</AttackName>
+      <Damage>
+        <Crush>1</Crush>
+      </Damage>
+      <MaxRange>2</MaxRange>
+      <PrepareTime>0</PrepareTime>
+      <RepeatTime>1000</RepeatTime>
+    </Melee>
+  </Attack>
+  <BuildingAI disable=""/>
+  <Decay>
+    <Active>false</Active>
+    <SinkingAnim>false</SinkingAnim>
+    <SinkProb>1.0</SinkProb>
+    <DelayTime>6</DelayTime>
+    <SinkRate>10000</SinkRate>
+    <SinkAccel>0</SinkAccel>
+  </Decay>
+  <GarrisonHolder disable=""/>
+  <Repairable disable=""/>
+  <Identity>
+    <GenericName>Kamikaze Bird</GenericName>
+    <SpecificName disable=""/>
+    <Icon>gaia/fauna_eagle.png</Icon>
+    <Classes datatype="tokens">KamikazeBird</Classes>
+  </Identity>
+  <UnitAI>
+    <DefaultStance>passive</DefaultStance>
+  </UnitAI>
+  <UnitMotionFlying>
+    <MaxSpeed>30</MaxSpeed>
+    <TakeoffSpeed>1</TakeoffSpeed>
+    <FlyingHeight>28</FlyingHeight>
+    <DiesInWater>false</DiesInWater>
+  </UnitMotionFlying>
+  <VisualActor>
+    <Actor>fauna/hawk.xml</Actor>
+  </VisualActor>
+</Entity>

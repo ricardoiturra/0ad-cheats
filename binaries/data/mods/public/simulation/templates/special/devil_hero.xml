@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="special/one_punch_hero">
+  <Attack>
+    <Ranged>
+      <PrepareTime op="mul_round">0.02</PrepareTime>
+      <RepeatTime op="mul_round">0.02</RepeatTime>
+    </Ranged>
+  </Attack>
+  <Builder disable=""/>
+  <Identity>
+    <GenericName>Devil</GenericName>
+    <Icon>units/achae/hero_xerxes.png</Icon>
+    <VisibleClasses datatype="tokens">-Builder -Worker</VisibleClasses>
+    <SelectionGroupName>special/devil_hero</SelectionGroupName>
+  </Identity>
+  <VisualActor>
+    <Actor>units/achaemenids/hero_infantry_archer_xerxes.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <group>
+    <variant name="burst">
+      <particles file="kamikaze_burst.xml"/>
+    </variant>
+  </group>
+  <group>
+    <variant name="dust">
+      <particles file="destruction_dust_large.xml"/>
+    </variant>
+  </group>
+</actor>

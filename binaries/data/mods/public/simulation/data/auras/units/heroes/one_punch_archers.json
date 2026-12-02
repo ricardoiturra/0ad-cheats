@@ -1,0 +1,11 @@
+{
+	"type": "range",
+	"radius": 50,
+	"affectedPlayers": ["Player", "MutualAlly"],
+	"affects": ["Archer !OnePunchHero"],
+	"modifications": [
+		{ "value": "Attack/Ranged/RepeatTime", "multiply": 0.2 }
+	],
+	"auraName": "One Punch Man's Archer Aura",
+	"auraDescription": "Nearby allied archers take one fifth of the usual time to reload."
+}
